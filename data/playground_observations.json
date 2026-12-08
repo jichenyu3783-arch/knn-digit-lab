@@ -1,0 +1,75 @@
+{
+  "source": "课程网页 Playground 实机操作记录",
+  "page_url": "https://relumeow.top/AIIntroduceCourse/ch5-ml/index.html#knn",
+  "browser": "Microsoft Edge (Playwright 控制，无头模式)",
+  "observed_at": "2026-12-08T20:05:00+08:00",
+  "note": "KNN 四组 K 在同一页面、同一留出样本上依次操作；K-means 为同一课程页面的另一算法面板。数值照页面显示抄录，截图见 screenshots/。",
+  "knn": {
+    "scene": "digits",
+    "test_case": {
+      "option_value": "0",
+      "page_label": "样本 1 · 标签 0",
+      "true_label": 0,
+      "coordinates": [0.69, 0.71],
+      "pixels": [0, 1, 0, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 0]
+    },
+    "runs": [
+      {
+        "k": 1,
+        "predicted_label": 0,
+        "votes": {"0": 1, "1": 0},
+        "correct": 10,
+        "total": 10,
+        "accuracy_percent": 100.0,
+        "kth_distance": 0.03
+      },
+      {
+        "k": 3,
+        "predicted_label": 0,
+        "votes": {"0": 3, "1": 0},
+        "correct": 10,
+        "total": 10,
+        "accuracy_percent": 100.0,
+        "kth_distance": 0.06
+      },
+      {
+        "k": 7,
+        "predicted_label": 0,
+        "votes": {"0": 7, "1": 0},
+        "correct": 10,
+        "total": 10,
+        "accuracy_percent": 100.0,
+        "kth_distance": 0.09
+      },
+      {
+        "k": 15,
+        "predicted_label": 0,
+        "votes": {"0": 15, "1": 0},
+        "correct": 10,
+        "total": 10,
+        "accuracy_percent": 100.0,
+        "kth_distance": 0.22
+      }
+    ]
+  },
+  "kmeans": {
+    "scene": "stores",
+    "note": "只改变簇数 K，迭代轮数保持 0，因此比较的是初始中心分配结果。",
+    "before": {
+      "k": 3,
+      "iteration": 0,
+      "nonempty_clusters": "3 / 3",
+      "inertia": 5.222,
+      "sample_1_cluster": 1,
+      "sample_1_cluster_size": 12
+    },
+    "after": {
+      "k": 4,
+      "iteration": 0,
+      "nonempty_clusters": "4 / 4",
+      "inertia": 4.869,
+      "sample_1_cluster": 1,
+      "sample_1_cluster_size": 11
+    }
+  }
+}
